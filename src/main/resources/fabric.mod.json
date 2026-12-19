@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "invisible_armor",
+	"version": "${version}",
+	"name": "Invisible Armor Enchantment",
+	"description": "Adds an Invisibility enchantment for armor. Wearing any enchanted piece grants Invisibility and hides enchanted pieces; clients with this mod render per-body-part hiding instead.",
+	"authors": [
+		"Me"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"custom": {
+		"fabric:mod_protocol_v1": {
+			"version": "1"
+		}
+	},
+	"entrypoints": {
+		"main": [
+			"com.example.invisiblearmor.InvisibleArmorMod"
+		]
+	},
+	"mixins": [
+		{
+			"config": "invisible_armor.mixins.json",
+			"environment": "server"
+		},
+		{
+			"config": "invisible_armor.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

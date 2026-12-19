@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.example.invisiblearmor.mixin.client",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"HumanoidMobRendererMixin",
+		"HumanoidRenderStateMixin",
+		"PlayerModelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
